@@ -20,11 +20,18 @@
       <span class="u-sr-only">Le Quoc Uy</span>
     </a>
   </div><!-- .site-foot__logo -->
+
+  <p class="site-foot__credit">
+    Design adapted from
+    <a href="https://wodniack.dev" target="_blank" rel="noopener">Antoine Wodniack's open-source portfolio</a>.
+  </p>
 </footer>
 
 <style lang="scss">
   .site-foot {
-    @include flex(row, center, center);
+    @include flex(column, center, center);
+
+    gap: 0.75rem;
 
     position: relative;
     z-index: 3;
@@ -47,6 +54,16 @@
           width: 1.875rem;
           height: 1.875rem;
         }
+      }
+    }
+
+    &__credit {
+      margin: 0;
+      font-size: 0.75rem;
+      opacity: 0.7;
+
+      a {
+        color: inherit;
       }
     }
   }

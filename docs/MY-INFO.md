@@ -35,8 +35,8 @@ Twitter/X URL: https://x.com/UyLeQuoc
 ## Header text
 
 ```
-Location line:  Software Engineer at CommandOSS, Vietnam.
-Status line:    Available for freelance work →
+Location line:  Full-Stack Engineer at CommandOSS, Vietnam.
+Status line:    LLM & AI agents on Sui and Walrus →   [Say hi]
 ```
 
 ---
